@@ -1,4 +1,4 @@
-# Flutter_webview_Updates
+# Flutter_webview_updates
 
 A Flutter WebView sample embedding the MF Central / CAS flow.
 
